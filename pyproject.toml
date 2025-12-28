@@ -1,0 +1,7 @@
+[project]
+name = "fido"
+version = "0.1.0"
+description = "A personal Google Calendar manager for Python"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
